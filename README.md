@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Content-Based Recommender System
 
 This repository contains a Jupyter Notebook that implements a **Content-Based Recommender System**. It is designed to recommend movies based on their attributes and user preferences.
@@ -65,3 +66,6 @@ Contributions are welcome! Please fork the repository and submit a pull request 
 - Libraries such as `scikit-learn` make similarity computation seamless and efficient.
 
 
+=======
+# movie_recommendation
+>>>>>>> 5170b7c2c64ff8a556e2710f03cc47686d2fa6cb
